@@ -1,0 +1,7 @@
+{
+  "name": "workshop-hub",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "mkdir dist && copy index.html dist && copy style.css dist && copy script.js dist"
+  }
+}
