@@ -1,64 +1,82 @@
-# The GitHub Workflow — Workshop Hub
+<div align="center">
 
-A beginner-friendly static website built for the **Microsoft Learn Student Ambassador** workshop titled:
+# The GitHub Workflow
 
-> **The GitHub Workflow: From Your First Commit to Cloud Deployment**
+### From your first commit to cloud deployment
 
-This site serves as the official information hub for the workshop and is also the live demo project used throughout the session to teach Git, GitHub, GitHub Actions, CI/CD, and Azure Static Web Apps deployment
+An interactive workshop hub for learning Git, GitHub, GitHub Actions, and Azure Static Web Apps.
 
----
+<p>
+  <a href="https://github.com/precious-05/workshop_practice/actions/workflows/azure-static-web-apps-wonderful-sea-0f04bcd00.yml">
+    <img src="https://img.shields.io/github/actions/workflow/status/precious-05/workshop_practice/azure-static-web-apps-wonderful-sea-0f04bcd00.yml?label=Azure%20deployment&style=for-the-badge&logo=githubactions&logoColor=white" alt="Azure deployment workflow status" />
+  </a>
+  <img src="https://img.shields.io/badge/workshop-Microsoft%20Learn%20Student%20Ambassador-5C2D91?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft Learn Student Ambassador workshop" />
+</p>
 
-## Features
+<p>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=git,github,githubactions,html,css,js,azure&theme=light" alt="Git, GitHub, GitHub Actions, HTML, CSS, JavaScript, and Azure" />
+  </a>
+</p>
 
-- Clean, responsive landing page
-- Workshop topic overview (Git, GitHub, Actions, Azure)
-- Live Demo Status box controlled by a single JavaScript variable
-- Interactive workshop checklist with show/hide toggle
-- Ready for deployment to Azure Static Web Apps
-
----
-
-## Technologies Used
-
-- **HTML5** — Semantic page structure
-- **CSS3** — Responsive styling with CSS Grid and Flexbox
-- **Vanilla JavaScript** — DOM manipulation and interactivity
-- **Azure Static Web Apps** — Cloud hosting (Phase 5)
-
-No frameworks, no build tools, no Node.js required. The entire project runs directly in the browser.
+</div>
 
 ---
 
-## How to Run Locally
+## About the workshop
 
-### Option 1: Open Directly in Browser
+This repository is both the information hub and live demo for **The GitHub Workflow: From Your First Commit to Cloud Deployment**. Follow the journey from tracking changes locally to publishing a static website with GitHub Actions and Azure.
 
-1. Download or clone this repository
-2. Double-click `index.html`
-3. The site opens in your default browser
+## What you'll learn
 
-### Option 2: VS Code Live Server (Recommended)
+| Topic | What you'll explore |
+| --- | --- |
+| Git fundamentals | Track changes, stage files, and create commits |
+| GitHub collaboration | Push to remote repositories and work with branches |
+| GitHub Actions | Understand workflow files and automate deployment |
+| Azure Static Web Apps | Publish a real static website to the cloud |
 
-1. Open the project folder in VS Code
-2. Install the **Live Server** extension by Ritwick Dey
-3. Right-click `index.html` → **Open with Live Server**
-4. The site opens at `http://127.0.0.1:5500` and auto-refreshes on save
+## Explore the demo
 
----
+- **Live deployment status** displays a value configured in `script.js`.
+- **Workshop checklist** can be shown or hidden as you follow the workshop.
+- **Responsive layout** uses plain HTML and CSS, with no framework or build step required.
 
-## Project Structure
-workshop-hub/
-├── index.html # Page structure
-├── style.css # Styling
-├── script.js # Interactivity and configuration
-├── README.md # This file
-└── .gitignore # Git exclusions (added in Phase 2)
+## Run it locally
 
+1. Clone this repository and open its folder:
 
-Author
-Your Name
-Microsoft Learn Student Ambassador
-BS Computer Science
+   ```bash
+   git clone https://github.com/precious-05/workshop_practice.git
+   cd workshop_practice
+   ```
 
-License
-This project is created for educational purposes as part of a university workshop.
+2. Open `index.html` in your browser.
+
+   For automatic refresh while editing, open the folder in VS Code and use the **Live Server** extension.
+
+## Deploy to Azure
+
+The GitHub Actions workflow in `.github/workflows/` deploys the site to Azure Static Web Apps when changes are pushed to `main`. Configure the `AZURE_STATIC_WEB_APPS_API_TOKEN_WONDERFUL_SEA_0F04BCD00` repository secret in GitHub before deployment.
+
+## Project structure
+
+```text
+workshop_practice/
+├── .github/
+│   └── workflows/    # Azure Static Web Apps deployment
+├── index.html        # Workshop page
+├── style.css         # Responsive styles
+├── script.js         # Demo values and checklist interaction
+└── readme.md         # Project guide
+```
+
+## Built with
+
+<p>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=html,css,js,azure&theme=light" alt="HTML, CSS, JavaScript, and Azure" height="40" />
+  </a>
+</p>
+
+Created for an educational university workshop by a Microsoft Learn Student Ambassador.
